@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'">
+  <meta name="description" content="Tinggalkan nama dan kata-katamu.">
+  <title>Kirim Pesan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="tengah">
+  <main class="kartu muncul">
+    <h1>Kirim Pesan</h1>
+    <p class="deskripsi">Tinggalkan sepatah dua patah kata. Pesanmu hanya akan dibaca oleh pemilik website ini.</p>
+
+    <form id="formPesan" novalidate>
+      <label for="nama">Nama Kamu</label>
+      <input id="nama" type="text" maxlength="50" autocomplete="name" placeholder="Contoh: Dina">
+      <small class="galat" id="galatNama" aria-live="polite"></small>
+
+      <label for="pesan">Tuliskan Kata-Kata Kamu</label>
+      <textarea id="pesan" rows="5" maxlength="1000" placeholder="Tulis pesanmu di sini..."></textarea>
+      <div class="baris">
+        <small class="galat" id="galatPesan" aria-live="polite"></small>
+        <small class="hitung" id="hitung">0/1000</small>
+      </div>
+
+      <!-- Jebakan bot spam, tidak terlihat oleh manusia -->
+      <input class="jebakan" id="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <button id="tombol" type="submit">Kirim Pesan</button>
+    </form>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
