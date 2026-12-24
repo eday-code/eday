@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Halaman ini tidak menyimpan data apa pun. Data baru dikirim server setelah login sah. -->
+  <main class="kartu muncul" id="layarLogin">
+    <h1>Admin</h1>
+    <p class="deskripsi">Masukkan kata sandi pemilik.</p>
+    <form id="formLogin">
+      <label for="sandi">Kata sandi</label>
+      <input id="sandi" type="password" autocomplete="current-password" required>
+      <small class="galat" id="galatLogin" aria-live="polite"></small>
+      <button id="tombolMasuk" type="submit">Masuk</button>
+    </form>
+  </main>
+
+  <section class="dashboard muncul" id="dashboard" hidden>
+    <div class="kepala">
+      <h1>Pesan Masuk</h1>
+      <div class="aksi">
+        <button class="sekunder" id="muatUlang" type="button">Muat ulang</button>
+        <button class="sekunder" id="keluar" type="button">Keluar</button>
+      </div>
+    </div>
+    <input id="cari" type="search" placeholder="Cari nama atau isi pesan..." aria-label="Cari pesan">
+    <p id="jumlah" aria-live="polite"></p>
+    <div class="daftar" id="daftar"></div>
+  </section>
+
+  <script src="config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
