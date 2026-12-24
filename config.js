@@ -1,7 +1,7 @@
 // ====== SATU-SATUNYA BAGIAN WEBSITE YANG WAJIB KAMU GANTI ======
 // Tempel URL Web App Google Apps Script kamu di antara tanda kutip.
 // Bentuknya: https://script.google.com/macros/s/XXXXXXXX/exec
-const API_URL = "https://script.google.com/macros/s";
+const API_URL = "https://script.google.com/macros/s/AKfycbwbgUNi_l4LswjHoOeot4zbWwUHUdF7NQIh8nvsJOUURrRlWuULu9OYqBdjrSL0U_E/exec";
 
 // Fungsi bersama untuk menghubungi server (jangan diubah)
 async function panggilServer(data) {
