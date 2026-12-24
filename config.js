@@ -5,7 +5,7 @@ const API_URL = "https://script.google.com/macros/s/AKfycbwb4R8krYybq-LJhrrA0UG5
 
 // Fungsi bersama untuk menghubungi server (jangan diubah)
 async function panggilServer(data) {
-  if (!API_URL.startsWith("https://script.google.com/macros/s/AKfycbwb4R8krYybq-LJhrrA0UG5PMo04aFPuSioM7djmdXjsUW0JsDbpllU1uBmTZ3pbSCv/exec")) {
+  if (!API_URL.startsWith("https://script.google.com/")) {
     throw new Error("URL Web App belum diisi di config.js.");
   }
   const pengendali = new AbortController();
